@@ -1,19 +1,41 @@
 ![banner](/ghbanner.jpg)
 
-Hey! I'm owlnai but you can call me Unai. My nickname originates from "owl" and "Unai".
+# Hey, I'm Unai! 🦉
 
-I'm a Full Stack Developer based in Spain 🇪🇸, currently working at **MRM Spain** for global brands.
+I'm a **Full-Stack Software Engineer** based in Spain 🇪🇸, also known as **Owlnai** — a combination of my name and my love for owls.
 
-While I'm proficient across various frameworks and libraries, I have a special affinity for the **Nuxt** and **Vue.js**.
+I build web applications, developer tools and the infrastructure behind them. I enjoy working across the entire product lifecycle, from shaping ideas and designing systems to shipping and maintaining them.
 
-**Some of my values**
+## What I do
 
-* Be kind.
-* [File over app](https://stephango.com/file-over-app).
+- **Web engineering:** Building and modernising production applications for global brands at MRM Spain, with a focus on maintainability and user experience.
+- **Architecture & cloud:** Designing integrations and working with serverless services, databases, authentication and cloud infrastructure.
+- **Developer experience:** Automating repetitive workflows, experimenting with AI-assisted engineering and building tools that make development less frictional.
+- **Open source & infrastructure:** Contributing to community projects and working with self-hosted services, deployment automation and observability.
 
-**Let's Connect:**
+## Technologies I work with
 
-* 🔗 LinkedIn: [in/owlnai](https://www.linkedin.com/in/owlnai)
-* 🌐 Personal website: [owlnai.com](https://owln.ai)
+| Area | Technologies |
+| --- | --- |
+| Frontend | TypeScript, Vue.js, Nuxt, Angular, React |
+| Backend & data | Node.js, Firebase, PostgreSQL, BigQuery |
+| Cloud & infrastructure | Google Cloud, Cloudflare, Docker, Linux, Proxmox |
+| Tooling | Git, Playwright, Rust |
 
-If you wish to contact me privately, you can contact me at [Bluesky's @owlnai.com](https://bsky.app/profile/owlnai.com)
+I have a particular soft spot for **Vue.js and Nuxt**, but I believe in choosing the right tools for the problem rather than the other way around.
+
+## Things I've built
+
+- [rex-git](https://github.com/owlnai/rex-git) — A terminal-based Git side pane for reviewing changes and managing commits without interrupting your workflow.
+- [watxt](https://github.com/owlnai/watxt) — A Node.js package for parsing WhatsApp chat exports.
+
+## A few things I believe in
+
+- Be kind.
+- [File over app](https://stephango.com/file-over-app).
+- Good engineering is about making complexity manageable.
+- The best tools help people focus on what actually matters.
+
+## Let's connect
+
+[Website](https://owln.ai) · [LinkedIn](https://www.linkedin.com/in/owlnai) · [Bluesky](https://bsky.app/profile/owlnai.com)
